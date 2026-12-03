@@ -1,6 +1,6 @@
 # menzo
 
-**security researcher & ai builder**
+**principal cybersec analyst & ai builder**
 
 [menzo.dev](https://menzo.dev) · [hi@menzo.dev](mailto:hi@menzo.dev) · [☕ buy me a coffee](https://ko-fi.com/canmenzo)
 
